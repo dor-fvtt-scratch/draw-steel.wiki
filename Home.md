@@ -6,8 +6,9 @@ This is the public wiki for the fan-made implementation of the Draw Steel system
 1. Project Status
 2. Getting Started
 3. System Settings
-4. Actors
-5. Items
+5. Creating a Character
+4. Actor Details
+5. Item Details
 6. Active Effects
 7. Combat
 8. FAQs
