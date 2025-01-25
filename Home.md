@@ -10,4 +10,5 @@ This is the public wiki for the fan-made implementation of the Draw Steel system
 5. Items
 6. Active Effects
 7. Combat
-8. 
+8. FAQs
+9. Technical Details
